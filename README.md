@@ -142,18 +142,6 @@ Also: [HippoRAG replication](https://github.com/HarisTahir2003/Data-Mining-Proje
 
 ---
 
-## ⚡ Recent Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=HarisTahir2003&theme=react-dark&hide_border=true&area=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=HarisTahir2003&theme=github-light&hide_border=true&area=true">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarisTahir2003&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
-  </picture>
-</div>
-
----
-
 ## ✍️ Random Dev Quote
 
 <div align="center">
