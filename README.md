@@ -5,10 +5,11 @@
 **Software & AI Engineer** · LLM and RAG systems, machine learning, and the full-stack products around them
 <br/>BSc Computer Science (AI), LUMS 2026 · Lahore, Pakistan
 
-<a href="https://portfolio-wheat-sigma-73.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-%23404040.svg?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://haristahirrana.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-%23404040.svg?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/haristahirrana/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://portfolio-wheat-sigma-73.vercel.app/Haris_Tahir_Rana_CV_AI_Engineer.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9_(AI)-%23B7472A.svg?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Résumé, AI Engineer (PDF)" /></a>
-<a href="https://portfolio-wheat-sigma-73.vercel.app/Haris_Tahir_Rana_CV_Software_Engineer.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9_(SWE)-%23B7472A.svg?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Résumé, Software Engineer (PDF)" /></a>
+<a href="https://haristahirrana.vercel.app/Haris_Tahir_Rana_CV.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-%23B7472A.svg?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Résumé (PDF)" /></a>
+<a href="https://haristahirrana.vercel.app/Haris_Tahir_Rana_CV_AI_Engineer.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9_(AI)-%23B7472A.svg?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Résumé, AI Engineer (PDF)" /></a>
+<a href="https://haristahirrana.vercel.app/Haris_Tahir_Rana_CV_Software_Engineer.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9_(SWE)-%23B7472A.svg?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Résumé, Software Engineer (PDF)" /></a>
 <a href="mailto:haristahirrana@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
