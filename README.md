@@ -41,8 +41,8 @@ that a clinician can inspect, and web platforms that keep data correct under rea
 **📈 [finrag](https://github.com/HarisTahir2003/finrag)**: agentic RAG over SEC 10-K filings
 
 Hybrid BM25 + dense retrieval with cross-encoder reranking over 50 filings from 10 companies, and a
-tool-calling agent that computes ratios instead of guessing them. **Right figure on 15/15 checkable
-questions · MRR 0.84 · faithfulness 0.975**, every figure linked to its source.
+tool-calling agent that computes ratios instead of guessing them. **Hit rate 1.00 · MRR 0.84 ·
+faithfulness 0.975**, every figure linked to its source.
 [**Live demo →**](https://finrag-74n.pages.dev)
 
 `Python` `LangChain` `ChromaDB` `FastAPI` `Next.js` `Cloud Run`
